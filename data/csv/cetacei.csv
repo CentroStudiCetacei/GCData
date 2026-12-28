@@ -1,4 +1,5 @@
 codice,data_rilievo,regione,provincia,comune,specie,cod_specie,sesso,lunghezza_cm,tipo_lunghezza,condizioni,tag,tag_rilascio,interazione,segnalato_da,rilevatore,struttura_rilevatore,lng,lat
+CSC261224CTt1,2026-12-24,Abruzzo,Teramo,Roseto degli Abruzzi,Tursiops truncatus,9,M,202.0,TOT,Morto,,,ND,Guardia Costiera,Ludovica Di Renzo,CSC/IZSAM,14.01276,42.68554
 CSC261021CTt1,2026-10-21,Emilia Romagna,Ravenna,Ravenna,Tursiops truncatus,9,F,246.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,12.31527,44.40277
 CSC261019CTt1,2026-10-19,Emilia Romagna,Ravenna,Ravenna,Tursiops truncatus,9,ND,180.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,12.33942,44.32788
 CSC261016CTt1,2026-10-16,Molise,Campobasso,Termoli,Tursiops truncatus,9,ND,255.0,TOT,Morto,,,ND,Guardia Costiera,Vincenzo Diana,CSC/ASL,14.93594,42.01503
@@ -64,10 +65,10 @@ CSC240427CND1,2024-04-27,Abruzzo,Teramo,Silvi,Indeterminato,5,ND,200.0,TOT,Morto
 CSC240327CSc1,2024-03-27,Abruzzo,Chieti,Ortona,Stenella coeruleoalba,8,M,190.0,TOT,Vivo,,,ND,Guardia Costiera,Francesca Trenta,Centro Studi Cetacei,14.41244,42.34459
 CSC240306CTt1,2024-03-06,Abruzzo,Teramo,Giulianova,Tursiops truncatus,9,M,202.0,TOT,Morto,,,ND,Guardia Costiera,Claudia Borgatti,Centro Studi Cetacei,13.96582,42.76273
 CSC231121CTt1,2023-11-21,Puglia,Foggia,Rodi Garganico,Tursiops truncatus,9,ND,259.0,TOT,Morto,,,ND,Privato cittadino,Alberto Abbenante,ASL,15.8416,41.925
-CSC231103CGg1,2023-11-03,Abruzzo,Chieti,Vasto,Grampus griseus,4,F,282.0,TOT,Morto,,,ND,Guardia Costiera,Fabrizio Di Fonzo,ASL,14.75124,42.08099
 CSC231103CTt1,2023-11-03,Marche,Ascoli Piceno,San Benedetto del Tronto,Tursiops truncatus,9,ND,220.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,13.91369,42.89676
-CSC231021CTt2,2023-10-21,Puglia,Foggia,Cagnano Varano,Tursiops truncatus,9,ND,305.0,TOT,Morto,,,ND,Guardia Costiera,Giuseppe Piacquadio,ASL,15.71309,41.91461
+CSC231103CGg1,2023-11-03,Abruzzo,Chieti,Vasto,Grampus griseus,4,F,282.0,TOT,Morto,,,ND,Guardia Costiera,Fabrizio Di Fonzo,ASL,14.75124,42.08099
 CSC231021CTt1,2023-10-21,Puglia,Foggia,Ischitella,Tursiops truncatus,9,ND,260.0,TOT,Morto,,,ND,Guardia Costiera,Giuseppe Piacquadio,ASL,15.77344,41.91831
+CSC231021CTt2,2023-10-21,Puglia,Foggia,Cagnano Varano,Tursiops truncatus,9,ND,305.0,TOT,Morto,,,ND,Guardia Costiera,Giuseppe Piacquadio,ASL,15.71309,41.91461
 CSC231017CTt1,2023-10-17,Abruzzo,Teramo,Silvi,Tursiops truncatus,9,M,280.0,TOT,Morto,,,ND,Guardia Costiera,Francesca Trenta,Centro Studi Cetacei,14.10185,42.57131
 CSC231016CTt1,2023-10-16,Marche,Ascoli Piceno,San Benedetto del Tronto,Tursiops truncatus,9,M,150.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,13.8873,42.9496
 CSC231015CTt1,2023-10-15,Lazio,Roma,Pomezia,Tursiops truncatus,9,M,213.0,TOT,Morto,,,ND,Guardia Costiera,Luigi De Gregorio,ASL,12.46179,41.61988
@@ -116,14 +117,14 @@ CSC211025CSc1,2021-10-25,Abruzzo,Chieti,San Vito Chietino,Stenella coeruleoalba,
 CSC211013CTt1,2021-10-13,Marche,Ancona,Ancona,Tursiops truncatus,9,ND,150.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,13.453,43.611
 CSC211010CTt1,2021-10-10,Abruzzo,Teramo,Martinsicuro,Tursiops truncatus,9,F,223.0,TOT,Morto,,,ND,Guardia Costiera,Claudia Borgatti,Centro Studi Cetacei,13.92378,42.87159
 CSC211001CTt1,2021-10-01,Abruzzo,Teramo,Roseto degli Abruzzi,Tursiops truncatus,9,F,274.0,TOT,Morto,,,Si,Privato cittadino,Claudia Borgatti,Centro Studi Cetacei,13.99095,42.71867
-CSC210929CTt1,2021-09-29,Abruzzo,Pescara,Città Sant'Angelo,Tursiops truncatus,9,F,160.0,TOT,Morto,,,ND,Guardia Costiera,Chiara Profico,Centro Studi Cetacei,14.15047,42.52697
 CSC210929CTt2,2021-09-29,Abruzzo,Chieti,Casalbordino,Tursiops truncatus,9,ND,247.0,TOT,Morto,,,Si,Guardia Costiera,Pietro Di Taranto,CSC/ASL,14.62688,42.19678
+CSC210929CTt1,2021-09-29,Abruzzo,Pescara,Città Sant'Angelo,Tursiops truncatus,9,F,160.0,TOT,Morto,,,ND,Guardia Costiera,Chiara Profico,Centro Studi Cetacei,14.15047,42.52697
 CSC210921CTt1,2021-09-21,Abruzzo,Teramo,Roseto degli Abruzzi,Tursiops truncatus,9,M,285.0,TOT,Morto,,,Si,Guardia Costiera,Ludovica Di Renzo,CSC/IZSAM,13.99048,42.71506
 CSC210916CTt1,2021-09-16,Lazio,Roma,Ardea,Tursiops truncatus,9,M,291.0,TOT,Morto,,,ND,Guardia Costiera,Valerio Manfrini,Ambito Rete Tarta Lazio,12.54519,41.54167
 CSC210913CTt1,2021-09-13,Molise,Campobasso,Petacciato,Tursiops truncatus,9,M,160.4,TOT,Morto,,,ND,Guardia Costiera,Ludovica Di Renzo,CSC/IZSAM,14.8406,42.0418
 CSC210901CSc1,2021-09-01,Sardegna,Cagliari,Villaputzu,Stenella coeruleoalba,8,ND,100.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,9.64066,39.45
-CSC210818CTt2,2021-08-18,Lazio,Roma,Roma,Tursiops truncatus,9,ND,180.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,12.32724,41.71195
 CSC210818CTt1,2021-08-18,Lazio,Roma,Cerveteri,Tursiops truncatus,9,ND,165.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,12.03277,41.97583
+CSC210818CTt2,2021-08-18,Lazio,Roma,Roma,Tursiops truncatus,9,ND,180.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,12.32724,41.71195
 CSC210716CTt1,2021-07-16,Abruzzo,Pescara,Pescara,Tursiops truncatus,9,ND,138.5,TOT,Morto,,,ND,Guardia Costiera,Simone Di Giacomo,Centro Studi Cetacei,14.24418,42.45155
 CSC210625CTt1,2021-06-25,Abruzzo,Teramo,Roseto degli Abruzzi,Tursiops truncatus,9,M,123.8,TOT,Morto,,,ND,Centro Studi Cetacei,Ludovica Di Renzo,CSC/IZSAM,13.99096,42.71832
 CSC210611CTt1,2021-06-11,Abruzzo,Teramo,Silvi,Tursiops truncatus,9,F,114.0,TOT,Morto,,,ND,Guardia Costiera,Sergio Guccione,Centro Studi Cetacei,14.0995,42.5745
@@ -139,9 +140,9 @@ CSC201212CTt1,2020-12-12,Sicilia,Trapani,Mazara del Vallo,Tursiops truncatus,9,N
 CSC201130CSc1,2020-11-30,Sicilia,Catania,Catania,Stenella coeruleoalba,8,M,200.0,TOT,Morto,,,No,Guardia Costiera,Dario Garofalo,Associazione,15.08528,37.47194
 CSC201122CTt1,2020-11-22,Emilia Romagna,Rimini,Rimini,Tursiops truncatus,9,ND,160.0,TOT,Morto,,,No,Guardia Costiera,Fondazione cetacea,Centro di Recupero,12.6275,44.0276
 CSC201121CTt3,2020-11-21,Emilia Romagna,Ravenna,Ravenna,Tursiops truncatus,9,F,170.0,TOT,Morto,,,No,Guardia Costiera,Fondazione cetacea,Centro di Recupero,12.284,44.501
+CSC201121CTt4,2020-11-21,Marche,Fermo,Porto San Giorgio,Tursiops truncatus,9,ND,160.0,TOT,Morto,,,No,Guardia Costiera,Fondazione cetacea,Centro di Recupero,13.7991,43.1825
 CSC201121CTt1,2020-11-21,Abruzzo,Pescara,Montesilvano,Tursiops truncatus,9,M,310.0,TOT,Morto,,,ND,Guardia Costiera,Chiara Profico,Centro Studi Cetacei,14.18583,42.49414
 CSC201121CTt2,2020-11-21,Abruzzo,Chieti,Torino di Sangro,Tursiops truncatus,9,F,286.0,TOT,Morto,,,ND,Guardia Costiera,Pietro Di Taranto,CSC/ASL,14.55839,42.22625
-CSC201121CTt4,2020-11-21,Marche,Fermo,Porto San Giorgio,Tursiops truncatus,9,ND,160.0,TOT,Morto,,,No,Guardia Costiera,Fondazione cetacea,Centro di Recupero,13.7991,43.1825
 CSC201115CTt1,2020-11-15,Marche,Ancona,Ancona,Tursiops truncatus,9,ND,250.0,TOT,Morto,,,No,Guardia Costiera,Fondazione cetacea,Centro di Recupero,13.28,43.36
 CSC201114CDd1,2020-11-14,Sicilia,Trapani,Mazara del Vallo,Delphinus delphis,3,F,200.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,12.61,37.61
 CSC201113CTt1,2020-11-13,Lazio,Latina,Terracina,Tursiops truncatus,9,ND,150.0,TOT,Morto,,,ND,Guardia Costiera,Non disponibile,Guardia Costiera,13.234,41.28444
@@ -161,8 +162,8 @@ CSC200712CSc1,2020-07-12,Lazio,Latina,Latina,Stenella coeruleoalba,8,ND,,TOT,Mor
 CSC200711CSc1,2020-07-11,Lazio,Roma,Nettuno,Stenella coeruleoalba,8,ND,198.0,TOT,Morto,,,ND,Privato cittadino,Luigi De Gregorio,ASL,12.67782,41.45401
 CSC200708CTt1,2020-07-08,Abruzzo,Chieti,Ortona,Tursiops truncatus,9,F,133.0,TOT,Morto,,,Si,Guardia Costiera,William Di Nardo,CSC/ASL,14.34209,42.3942
 CSC200708CSc1,2020-07-08,Lazio,Latina,San Felice Circeo,Stenella coeruleoalba,8,M,195.0,TOT,Morto,,,ND,Privato cittadino,Benito Guglietta,ASL,13.10056,41.23423
-CSC200707CTt2,2020-07-07,Abruzzo,Chieti,Ortona,Tursiops truncatus,9,F,247.0,TOT,Morto,,,No,Guardia Costiera,William Di Nardo,CSC/ASL,14.44065,42.31275
 CSC200707CTt1,2020-07-07,Molise,Campobasso,Petacciato,Tursiops truncatus,9,ND,,,Morto,,,ND,Guardia Costiera,Gianluca Barbuto,Centro Studi Cetacei,14.89966,42.02156
+CSC200707CTt2,2020-07-07,Abruzzo,Chieti,Ortona,Tursiops truncatus,9,F,247.0,TOT,Morto,,,No,Guardia Costiera,William Di Nardo,CSC/ASL,14.44065,42.31275
 CSC200702CSc1,2020-07-02,Lazio,Roma,Ardea,Stenella coeruleoalba,8,ND,198.0,TOT,Morto,,,ND,Privato cittadino,Luigi De Gregorio,ASL,12.54854,41.53841
 CSC200701CSc1,2020-07-01,Lazio,Roma,Fiumicino,Stenella coeruleoalba,8,ND,,TOT,Morto,,,ND,Guardia Costiera,Lino Serra,Guardia Costiera,12.1345,41.9202
 CSC200629CSc1,2020-06-29,Lazio,Roma,Fiumicino,Stenella coeruleoalba,8,ND,167.0,TOT,Morto,,,ND,Privato cittadino,Mario Casale,Guardia Costiera,12.21181,41.81278
@@ -337,8 +338,8 @@ CSC161126CTt1,2016-11-26,Emilia Romagna,Ferrara,Comacchio,Tursiops truncatus,9,N
 CSC161125CTt1,2016-11-25,Marche,Ancona,Montemarciano,Tursiops truncatus,9,ND,170.0,TOT,Morto,,,ND,Privato cittadino,anonimo,Guardia Costiera,13.34056,43.65417
 CSC161125CTt2,2016-11-25,Emilia Romagna,Ferrara,Comacchio,Tursiops truncatus,9,ND,210.0,TOT,Morto,,,ND,Privato cittadino,Valeria Angelini,Centro di Recupero,12.24111,44.68833
 CSC161118CSc1,2016-11-18,Sicilia,Trapani,Campobello di Mazara,Stenella coeruleoalba,8,ND,110.0,TOT,Morto,,,ND,Privato cittadino,Mauceri,Istituto Zooprofilattico,12.755,37.57696
-CSC161112CSc1,2016-11-12,Puglia,Taranto,Taranto,Stenella coeruleoalba,8,F,204.0,TOT,Morto,,,ND,Privato cittadino,Monica Barnaba,Centro Studi Cetacei,17.13944,40.51361
 CSC161112CTt1,2016-11-12,Abruzzo,Teramo,Roseto degli Abruzzi,Tursiops truncatus,9,M,308.0,TOT,Morto,,,Si,Guardia Costiera,Claudia Borgatti,Centro Studi Cetacei,13.98836,42.7236
+CSC161112CSc1,2016-11-12,Puglia,Taranto,Taranto,Stenella coeruleoalba,8,F,204.0,TOT,Morto,,,ND,Privato cittadino,Monica Barnaba,Centro Studi Cetacei,17.13944,40.51361
 CSC161112CTt2,2016-11-12,Lazio,Viterbo,Tarquinia,Tursiops truncatus,9,ND,300.0,TOT,Morto,,,ND,Guardia Costiera,Vincenzo Presciutti,ASL,11.63916,42.29083
 CSC161110CSc1,2016-11-10,Puglia,Taranto,Taranto,Stenella coeruleoalba,8,M,109.0,TOT,Morto,,,ND,ASP,Monica Barnaba,Centro Studi Cetacei,17.21944,40.40916
 CSC161106CTt1,2016-11-06,Marche,Ascoli Piceno,Cupra Marittima,Tursiops truncatus,9,M,300.0,TOT,Morto,,,ND,Guardia Costiera,Galosi Francesco,ASUR,13.86111,43.02667
@@ -346,8 +347,8 @@ CSC161106CSc1,2016-11-06,Puglia,Taranto,Massafra,Stenella coeruleoalba,8,F,125.0
 CSC161104CSc1,2016-11-04,Lazio,Latina,Sabaudia,Stenella coeruleoalba,8,M,145.0,TOT,Morto,,,ND,Privato cittadino,Rossella Tommasi,ASL,12.93536,41.37221
 CSC161103CTt1,2016-11-03,Lazio,Roma,Anzio,Tursiops truncatus,9,ND,128.0,TOT,Morto,,,ND,Privato cittadino,Luigi De Gregorio,ASL,12.6045,41.47158
 CSC161021CTt1,2016-10-21,Lazio,Roma,Anzio,Tursiops truncatus,9,F,119.0,TOT,Morto,,,ND,Guardia Costiera,Valerio Manfrini,Centro Studi Cetacei,12.6018,41.47477
-CSC161020CND2,2016-10-20,Puglia,Taranto,Massafra,Indeterminato,5,ND,198.0,TOT,Morto,,,ND,Privato cittadino,Monica Barnaba,Centro Studi Cetacei,17.08555,40.51972
 CSC161020CND1,2016-10-20,Puglia,Taranto,Massafra,Indeterminato,5,ND,155.0,TOT,Morto,,,ND,Privato cittadino,Monica Barnaba,Centro Studi Cetacei,17.07666,40.51888
+CSC161020CND2,2016-10-20,Puglia,Taranto,Massafra,Indeterminato,5,ND,198.0,TOT,Morto,,,ND,Privato cittadino,Monica Barnaba,Centro Studi Cetacei,17.08555,40.51972
 CSC161018CTt1,2016-10-18,Abruzzo,Pescara,Pescara,Tursiops truncatus,9,F,250.0,TOT,Morto,,,No,Privato cittadino,Claudia Borgatti,Centro Studi Cetacei,14.44682,42.57776
 CSC161016CTt1,2016-10-16,Marche,Ancona,Senigallia,Tursiops truncatus,9,ND,200.0,TOT,Morto,,,ND,Privato cittadino,Donninelli Dino,ASUR,13.291,43.6769
 CSC160927CTt1,2016-09-27,Marche,Ascoli Piceno,Massignano,Tursiops truncatus,9,ND,200.0,TOT,Morto,,,ND,Privato cittadino,Della Noce Giuseppe,ASUR,13.85056,43.06
@@ -458,14 +459,14 @@ CSC141003CTt1,2014-10-03,Emilia Romagna,Ravenna,Ravenna,Tursiops truncatus,9,ND,
 CSC140930CTt1,2014-09-30,Marche,Ancona,Senigallia,Tursiops truncatus,9,M,290.0,TOT,Morto,,,ND,Privato cittadino,Donninelli Dino,ASL,13.25051,43.6997
 CSC140926CTt1,2014-09-26,Abruzzo,Chieti,Francavilla al Mare,Tursiops truncatus,9,M,298.0,TOT,Morto,,,No,Guardia Costiera,William Di Nardo,ASL,14.28209,42.427
 CSC140920CSc1,2014-09-20,Calabria,Reggio di Calabria,Villa San Giovanni,Stenella coeruleoalba,8,F,181.0,TOT,Morto,,,ND,ASP,Elena Madeo,Centro Studi Cetacei,15.63547,38.23021
-CSC140912CPm3,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,F,733.0,TOT,Vivo,,,No,Guardia Costiera,Ludovica Di Renzo,Centro Studi Cetacei,14.70267,42.17447
-CSC140912CPm2,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,F,838.0,TOT,Morto,,,No,Guardia Costiera,Iginio Piscione,Centro Studi Cetacei,14.70398,42.17416
 CSC140912CPm1,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,F,895.0,TOT,Morto,,,No,Guardia Costiera,Sergio Guccione,Centro Studi Cetacei,14.7022,42.17436
 CSC140912CPm6,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,ND,650.0,TOT,Vivo,,,No,Guardia Costiera,Ludovica Di Renzo,Centro Studi Cetacei,14.70302,42.17427
 CSC140912CPm7,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,ND,700.0,TOT,Vivo,,,No,Guardia Costiera,Iginio Piscione,Centro Studi Cetacei,14.70308,42.17428
+CSC140912CPm3,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,F,733.0,TOT,Vivo,,,No,Guardia Costiera,Ludovica Di Renzo,Centro Studi Cetacei,14.70267,42.17447
+CSC140912CPm2,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,F,838.0,TOT,Morto,,,No,Guardia Costiera,Iginio Piscione,Centro Studi Cetacei,14.70398,42.17416
+CSC140912CPm4,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,M,98.0,TOT,Morto,,,No,Centro Studi Cetacei,Vincenzo Olivieri,Centro Studi Cetacei,14.7022,42.17436
 CSC140912CPm5,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,ND,750.0,TOT,Vivo,,,No,Guardia Costiera,Sergio Guccione,Centro Studi Cetacei,14.70296,42.1743
 CSC140912CPm8,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,ND,620.0,TOT,Vivo,,,No,Guardia Costiera,Vincenzo Olivieri,Centro Studi Cetacei,14.70348,42.17419
-CSC140912CPm4,2014-09-12,Abruzzo,Chieti,Vasto,Physeter macrocephalus,7,M,98.0,TOT,Morto,,,No,Centro Studi Cetacei,Vincenzo Olivieri,Centro Studi Cetacei,14.7022,42.17436
 CSC140909CTt1,2014-09-09,Abruzzo,Chieti,,Tursiops truncatus,9,ND,100.0,TOT,Morto,,,No,Guardia Costiera,Massimo Genovesi,ASL,14.68548,42.17947
 CSC140907CTt1,2014-09-07,Abruzzo,Chieti,,Tursiops truncatus,9,F,124.0,TOT,Morto,,,No,Guardia Costiera,Alberto Marzollo,ASL,14.39175,42.37155
 CSC140828CTt1,2014-08-28,Abruzzo,Teramo,Giulianova,Tursiops truncatus,9,F,160.0,TOT,Morto,,,No,Guardia Costiera,Vincenzo Perretti,ASL,13.95699,42.77844
